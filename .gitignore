@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project specifics
+data/raw/
+outputs/
+.ipynb_checkpoints/
